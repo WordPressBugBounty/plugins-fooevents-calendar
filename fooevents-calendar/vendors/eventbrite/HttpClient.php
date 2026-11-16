@@ -79,7 +79,17 @@ class HttpClient extends AccessMethods
         if ($response == NULL) {
             $response = array();
         }
-        $response['response_headers'] = $http_response_header;
+        if (function_exists('http_get_last_response_headers')) {
+            $response_headers = http_get_last_response_headers();
+        } else {
+            $response_headers = isset($http_response_header) ? $http_response_header : array();
+        }
+
+        if (!is_array($response_headers)) {
+            $response_headers = array();
+        }
+
+        $response['response_headers'] = $response_headers;
         return $response;
     }
 

@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: FooEvents Calendar\n"
-"POT-Creation-Date: 2026-08-31T17:57:48+00:00\n"
+"POT-Creation-Date: 2026-11-02T18:28:48+00:00\n"
 "PO-Revision-Date: 2026-06-15 17:03-0700\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -30,7 +30,7 @@ msgid "Display your events in a stylish calendar on your WordPress website using
 msgstr ""
 
 #. Author of the plugin
-#: fooevents-calendar.php class-fooevents-calendar.php:252
+#: fooevents-calendar.php class-fooevents-calendar.php:260
 #: templates/calendar-options-layout.php:16
 #: templates/calendar-options-layout.php:21
 msgid "FooEvents"
@@ -41,128 +41,144 @@ msgstr "FooEvents"
 msgid "https://www.fooevents.com/"
 msgstr ""
 
-#: class-fooevents-calendar.php:260 class-fooevents-calendar.php:2395
+#: class-fooevents-calendar.php:268 class-fooevents-calendar.php:2496
 #: templates/calendar-options-layout.php:31
 #: src/fooevents-calendar-shortcode/edit.js:66
 msgid "Calendar Settings"
 msgstr "Impostazioni del calendario"
 
-#: class-fooevents-calendar.php:393
+#: class-fooevents-calendar.php:401
 msgid "Imported Events"
 msgstr "Event importati"
 
-#: class-fooevents-calendar.php:394
+#: class-fooevents-calendar.php:402
 msgid "Imported Event"
 msgstr "Evento importato"
 
-#: class-fooevents-calendar.php:429
+#: class-fooevents-calendar.php:445
 msgid "Event Settings"
 msgstr "Impostazioni dell'evento"
 
-#: class-fooevents-calendar.php:497
+#: class-fooevents-calendar.php:525
 msgid "Day"
 msgstr "Giorno"
 
-#: class-fooevents-calendar.php:908
+#: class-fooevents-calendar.php:948
 msgid "Event start date required for Eventbrite."
 msgstr "Data di inizio dell'evento richiesta per Eventbrite."
 
-#: class-fooevents-calendar.php:914
+#: class-fooevents-calendar.php:961
 msgid "Event end date required for Eventbrite."
 msgstr "Data di fine evento richiesta per Eventbrite."
 
-#: class-fooevents-calendar.php:920
+#: class-fooevents-calendar.php:967
 msgid "Event title required for Eventbrite."
 msgstr "Titolo dell'evento richiesto per Eventbrite."
 
+#: class-fooevents-calendar.php:1152 class-fooevents-calendar.php:1160
+msgid "Security check failed."
+msgstr "Verifica di sicurezza fallita."
+
+#: class-fooevents-calendar.php:1168
+msgid "Eventbrite token not configured."
+msgstr "Token Eventbrite non configurato."
+
+#: class-fooevents-calendar.php:1186
+msgid "Unable to fetch Eventbrite user details."
+msgstr "Impossibile recuperare i dettagli dell'utente Eventbrite."
+
+#: class-fooevents-calendar.php:1199
+msgid "Unable to fetch Eventbrite organization details."
+msgstr "Impossibile recuperare i dettagli dell'organizzazione Eventbrite."
+
 #. translators: %1$d is replaced with the number of events added. %2$d is replaced with the number of events updated
-#: class-fooevents-calendar.php:1215
+#: class-fooevents-calendar.php:1305
 #, php-format
 msgid "%1$d events added. %2$d events updated."
 msgstr "Sono stati aggiunti %1$d eventi. Sono stati aggiornati %2$d eventi."
 
-#: class-fooevents-calendar.php:1285 class-fooevents-calendar.php:1434
+#: class-fooevents-calendar.php:1386 class-fooevents-calendar.php:1535
 msgid "Book ticket"
 msgstr "Prenota un biglietto"
 
-#: class-fooevents-calendar.php:1541
+#: class-fooevents-calendar.php:1642
 msgid "Today"
 msgstr "Oggi"
 
-#: class-fooevents-calendar.php:2401
+#: class-fooevents-calendar.php:2502
 msgid "Enable 24 hour time format"
 msgstr "Abilita il formato orario a 24 ore"
 
-#: class-fooevents-calendar.php:2405
+#: class-fooevents-calendar.php:2506
 msgid "Uses 24 hour time format on the calendar."
 msgstr "Utilizza il formato di orario a 24 ore sul calendario."
 
-#: class-fooevents-calendar.php:2409
+#: class-fooevents-calendar.php:2510
 msgid "Only display start day"
 msgstr "Mostra solo il giorno di inizio"
 
-#: class-fooevents-calendar.php:2413
+#: class-fooevents-calendar.php:2514
 msgid "When multi-day plugin is active only display the event start day"
 msgstr "Quando il plugin per eventi multi-giornalieri è attivo, visualizza solo il giorno di inizio dell'evento"
 
-#: class-fooevents-calendar.php:2417
+#: class-fooevents-calendar.php:2518
 msgid "Enable full day events"
 msgstr "Abilita eventi per l'intera giornata"
 
-#: class-fooevents-calendar.php:2421
+#: class-fooevents-calendar.php:2522
 msgid "Removes event time from calendar entry titles."
 msgstr "Rimuove l'orario dell'evento dai titoli delle voci del calendario."
 
-#: class-fooevents-calendar.php:2425 templates/calendar-options.php:45
+#: class-fooevents-calendar.php:2526 templates/calendar-options.php:45
 msgid "Display number of tickets left"
 msgstr "Mostra il numero di biglietti rimasti."
 
-#: class-fooevents-calendar.php:2429
+#: class-fooevents-calendar.php:2530
 msgid "Displays the stock of the event or booking slot next to the title."
 msgstr "Mostra la disponibilità dell'evento o dello slot di prenotazione accanto al titolo."
 
-#: class-fooevents-calendar.php:2433 templates/calendar-options.php:52
+#: class-fooevents-calendar.php:2534 templates/calendar-options.php:52
 msgid "Calendar theme"
 msgstr "Tema del calendario"
 
-#: class-fooevents-calendar.php:2439 class-fooevents-calendar.php:2455
+#: class-fooevents-calendar.php:2540 class-fooevents-calendar.php:2556
 #: templates/calendar-options.php:55 templates/calendar-options.php:68
 msgid "Default"
 msgstr "Predefinito"
 
-#: class-fooevents-calendar.php:2440 templates/calendar-options.php:56
+#: class-fooevents-calendar.php:2541 templates/calendar-options.php:56
 msgid "Light"
 msgstr "Luce"
 
-#: class-fooevents-calendar.php:2441 templates/calendar-options.php:57
+#: class-fooevents-calendar.php:2542 templates/calendar-options.php:57
 msgid "Dark"
 msgstr "Scuro"
 
-#: class-fooevents-calendar.php:2442 templates/calendar-options.php:58
+#: class-fooevents-calendar.php:2543 templates/calendar-options.php:58
 msgid "Flat"
 msgstr "Flat"
 
-#: class-fooevents-calendar.php:2443 templates/calendar-options.php:59
+#: class-fooevents-calendar.php:2544 templates/calendar-options.php:59
 msgid "Minimalist"
 msgstr "Minimalista"
 
-#: class-fooevents-calendar.php:2445
+#: class-fooevents-calendar.php:2546
 msgid "Selects calendar theme to be used on Wordpress frontend."
 msgstr "Scegli il tema del calendario da utilizzare sul frontend di Wordpress."
 
-#: class-fooevents-calendar.php:2449 templates/calendar-options.php:65
+#: class-fooevents-calendar.php:2550 templates/calendar-options.php:65
 msgid "Events list theme"
 msgstr "Tema elenco eventi"
 
-#: class-fooevents-calendar.php:2456 templates/calendar-options.php:69
+#: class-fooevents-calendar.php:2557 templates/calendar-options.php:69
 msgid "Light Card"
 msgstr "Carta Leggera"
 
-#: class-fooevents-calendar.php:2457 templates/calendar-options.php:70
+#: class-fooevents-calendar.php:2558 templates/calendar-options.php:70
 msgid "Dark Card"
 msgstr "Carta scura"
 
-#: class-fooevents-calendar.php:2459
+#: class-fooevents-calendar.php:2560
 msgid "Selects events list theme to be used on Wordpress frontend."
 msgstr "Scegli il tema della lista degli eventi da utilizzare sul frontend di Wordpress."
 
@@ -174,52 +190,52 @@ msgstr "Calendario di FooEvents"
 msgid "A calendar or list view of your site's Events."
 msgstr "Una vista calendario o lista degli eventi del tuo sito."
 
-#: classes/class-fooevents-calendar-widget.php:152
+#: classes/class-fooevents-calendar-widget.php:194
 msgid "Title"
 msgstr "Titolo"
 
-#: classes/class-fooevents-calendar-widget.php:156
+#: classes/class-fooevents-calendar-widget.php:198
 msgid "Layout Type"
 msgstr "Tipo di layout"
 
-#: classes/class-fooevents-calendar-widget.php:161
+#: classes/class-fooevents-calendar-widget.php:203
 #: templates/calendar-options.php:14 templates/calendar-options.php:30
 msgid "Calendar"
 msgstr "Calendario"
 
-#: classes/class-fooevents-calendar-widget.php:162
+#: classes/class-fooevents-calendar-widget.php:204
 msgid "List view"
 msgstr "Vista elenco"
 
-#: classes/class-fooevents-calendar-widget.php:167
+#: classes/class-fooevents-calendar-widget.php:209
 msgid "Default date of calendar view"
 msgstr "Data predefinita della visualizzazione del calendario"
 
-#: classes/class-fooevents-calendar-widget.php:168
+#: classes/class-fooevents-calendar-widget.php:210
 msgid "Example: 2016-09-01"
 msgstr "Esempio: 2016-09-01"
 
-#: classes/class-fooevents-calendar-widget.php:169
+#: classes/class-fooevents-calendar-widget.php:211
 msgid "If empty, calendar will default to current date."
 msgstr "Se vuoto, il calendario si aggiornerà alla data corrente."
 
-#: classes/class-fooevents-calendar-widget.php:174
+#: classes/class-fooevents-calendar-widget.php:216
 msgid "Number of events to display"
 msgstr "Numero di eventi da visualizzare"
 
-#: classes/class-fooevents-calendar-widget.php:178
+#: classes/class-fooevents-calendar-widget.php:220
 msgid "Sort"
 msgstr "Ordina"
 
-#: classes/class-fooevents-calendar-widget.php:181
+#: classes/class-fooevents-calendar-widget.php:223
 msgid "Current"
 msgstr "Attuale"
 
-#: classes/class-fooevents-calendar-widget.php:183
+#: classes/class-fooevents-calendar-widget.php:225
 msgid "ASC"
 msgstr "ASC"
 
-#: classes/class-fooevents-calendar-widget.php:184
+#: classes/class-fooevents-calendar-widget.php:226
 msgid "DESC"
 msgstr "DESC"
 
