@@ -1,5 +1,5 @@
-1. Please use default.po for your translations. The file default.po is located in the root folder of this plugin.
+1. Use fooevents-calendar.pot in this directory as the template for your translations.
 
 2. Use the text domain fooevents-calendar. E.g fooevents-calendar-en_CA.po
 
-3. Place language files in this directory
+3. Place locale PO and compiled MO files in this directory.

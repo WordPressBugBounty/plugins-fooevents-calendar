@@ -1364,7 +1364,7 @@ class FooEvents_Calendar {
 
 		if ( ! empty( $attributes['product'] ) ) {
 
-			$product_id = $attributes['product'];
+			$product_id = absint( $attributes['product'] );
 
 		}
 
@@ -1372,6 +1372,31 @@ class FooEvents_Calendar {
 		if ( ! empty( $product_id ) ) {
 
 			$event = get_post( $product_id );
+
+			if ( ! empty( $event ) ) {
+
+				$post_status_obj      = get_post_status_object( $event->post_status );
+				$is_publicly_viewable = false;
+
+				if ( ! empty( $post_status_obj ) && ! empty( $post_status_obj->public ) ) {
+
+					$is_publicly_viewable = true;
+
+				}
+
+				if ( ! $is_publicly_viewable && ! current_user_can( 'read_post', $event->ID ) ) {
+
+					$event = null;
+
+				}
+
+				if ( ! empty( $event ) && post_password_required( $event ) ) {
+
+					$event = null;
+
+				}
+
+			}
 
 			$ticket_term = get_post_meta( $product_id, 'WooCommerceEventsTicketOverride', true );
 
